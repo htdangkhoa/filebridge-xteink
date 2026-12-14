@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "app_id": "filebridge",
+      "name": "File Bridge",
+      "version": "0.1.0",
+      "description": "Move files between the reader and a computer on the same Wi-Fi, with no cable. Start the server on the computer.",
+      "devices": ["X4 Pro"],
+      "firmware": "26121201",
+      "category": "tools",
+      "package": "https://github.com/htdangkhoa/filebridge-xteink/releases/latest/download/filebridge.xtapp",
+      "icon": "apps/filebridge/icon.png",
+      "homepage": "https://github.com/htdangkhoa/filebridge-xteink#readme",
+      "license": "MIT"
+    }
+  ]
+}

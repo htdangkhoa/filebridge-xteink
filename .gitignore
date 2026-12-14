@@ -1,0 +1,4 @@
+# build outputs: attach dist/*.xtapp to a GitHub release instead of committing them
+*.xtapp
+dist/
+__pycache__/
